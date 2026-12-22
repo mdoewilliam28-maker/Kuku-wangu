@@ -1,0 +1,10 @@
+{
+  "name": "Kuku Wangu Poultry Manager",
+  "short_name": "Kuku Wangu",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6ef",
+  "theme_color": "#183b2a",
+  "description": "Poultry business management in Swahili and English",
+  "icons": []
+}
